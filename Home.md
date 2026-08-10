@@ -1,1 +1,40 @@
-Welcome to the CubicJ-Brewing wiki!
+**English** · [한국어](Home-(Korean))
+
+---
+
+# CubicJ Brewing
+
+An [Obsidian](https://obsidian.md) plugin for coffee brewing — real-time BLE scale integration, guided brew flow, and structured record keeping, all inside your vault.
+
+> Currently supports **Acaia Pearl S** on **Windows**. Other Acaia models and platforms are planned.
+
+## What it does
+
+- Connects directly to an Acaia Pearl S over Bluetooth — no companion app required
+- Guides you through a 5-step brew flow: method → bean → variables → brewing → memo
+- Records a live weight-over-time profile chart during brewing
+- Tracks bean inventory, brew history, and equipment as plain files in your vault
+
+## Pages
+
+| Page | What's inside |
+|------|---------------|
+| [Installation](Installation) | Requirements, release zip layout, install steps |
+| [Getting Started](Getting-Started) | Scale connection, brew flow, code blocks, commands, settings |
+| [Troubleshooting](Troubleshooting) | Connection issues, data recovery, debug logging |
+
+## Platform support
+
+BLE, the brewing sidebar, and the live chart are desktop-only. On mobile the plugin still provides bean inventory, brew history, and daily records in read-only-friendly form.
+
+| Feature | Desktop | Mobile |
+|---------|---------|--------|
+| Bean inventory, brew history, daily records | ✅ | ✅ |
+| Brew detail with profile chart | ✅ | ✅ |
+| BLE scale connection & brewing sidebar | ✅ (Windows) | — |
+
+## Links
+
+- [Latest release](https://github.com/cubicj/CubicJ-Brewing/releases/latest)
+- [Issue tracker](https://github.com/cubicj/CubicJ-Brewing/issues)
+- [README](https://github.com/cubicj/CubicJ-Brewing#readme)
