@@ -38,6 +38,17 @@ npm run build
 
 `npm run build` runs tests, typecheck, and the production esbuild bundle. Copy `main.js`, `manifest.json`, and `styles.css` into the plugin folder along with a `noble/` folder containing the `@stoprocent/noble` native dependencies.
 
+### Development scripts
+
+```bash
+npm run dev          # watch mode, repo-local only
+npm run build        # test → typecheck → production build
+npm run test         # vitest (single run)
+npm run test:watch   # vitest (watch mode)
+npm run check        # typecheck only
+npm run lint         # eslint
+```
+
 ## Updating
 
 Replace the plugin folder contents with the new release zip contents and restart Obsidian. Your data is stored in the vault (not the plugin folder), so updates never touch your records — see [Getting Started](Getting-Started#where-your-data-lives).

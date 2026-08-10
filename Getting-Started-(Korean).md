@@ -45,6 +45,18 @@
 - ```` ```brews ```` — 원두별 브루 히스토리 테이블. 새 원두 노트에 자동 삽입되며 `type: bean` frontmatter가 필요합니다
 - ```` ```brew-day ```` — 일일 브루 기록. `YYYY-MM-DD.md` 형식의 일일노트에 추가하세요
 
+<img src="https://raw.githubusercontent.com/cubicj/CubicJ-Brewing/main/assets/ko/beans-table.png" alt="원두 인벤토리 — 로스팅 일수와 잔여 무게" width="720">
+
+*원두 인벤토리 — 원두별 로스팅 일수, 남은 원두 무게, 상태 추적*
+
+<img src="https://raw.githubusercontent.com/cubicj/CubicJ-Brewing/main/assets/ko/brews-table.png" alt="브루잉 기록 테이블 — 날짜, 방식, 메모" width="720">
+
+*원두별 브루잉 히스토리 테이블*
+
+<img src="https://raw.githubusercontent.com/cubicj/CubicJ-Brewing/main/assets/ko/brews-detail.png" alt="브루잉 상세 모달 — 프로파일 차트" width="720">
+
+*브루잉 상세 — 추출 파라미터와 무게-시간 그래프*
+
 원두 노트는 frontmatter가 있는 일반 노트입니다 — 특별한 폴더 구조가 필요 없습니다:
 
 ```yaml

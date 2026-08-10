@@ -45,6 +45,18 @@ Three code blocks render live widgets in your notes:
 - ```` ```brews ```` — per-bean brew history table. Auto-inserted into new bean notes; requires `type: bean` frontmatter
 - ```` ```brew-day ```` — daily brew records. Add it to a daily note named `YYYY-MM-DD.md`
 
+<img src="https://raw.githubusercontent.com/cubicj/CubicJ-Brewing/main/assets/beans-table.png" alt="Bean inventory with roast days and remaining weight" width="720">
+
+*Bean inventory — roast days, remaining weight, and status tracking per bean*
+
+<img src="https://raw.githubusercontent.com/cubicj/CubicJ-Brewing/main/assets/brews-table.png" alt="Brew records table with date, method, and memo" width="720">
+
+*Per-bean brew history table*
+
+<img src="https://raw.githubusercontent.com/cubicj/CubicJ-Brewing/main/assets/brews-detail.png" alt="Brew detail modal with profile chart" width="720">
+
+*Brew detail — extraction parameters and weight-over-time profile chart*
+
 Bean notes are regular notes with frontmatter — no special folder structure required:
 
 ```yaml

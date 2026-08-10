@@ -38,6 +38,17 @@ npm run build
 
 `npm run build`는 테스트, 타입체크, 프로덕션 esbuild 번들을 순서대로 실행합니다. `main.js`, `manifest.json`, `styles.css`를 플러그인 폴더에 복사하고, `@stoprocent/noble` 네이티브 의존성이 담긴 `noble/` 폴더도 함께 넣어야 합니다.
 
+### 개발 스크립트
+
+```bash
+npm run dev          # 워치 모드, 리포 내부만
+npm run build        # 테스트 → 타입체크 → 프로덕션 빌드
+npm run test         # vitest (단일 실행)
+npm run test:watch   # vitest (워치 모드)
+npm run check        # 타입체크만
+npm run lint         # eslint
+```
+
 ## 업데이트
 
 플러그인 폴더 내용을 새 릴리즈 zip 내용으로 교체하고 Obsidian을 재시작하면 됩니다. 데이터는 플러그인 폴더가 아닌 볼트에 저장되므로 업데이트해도 기록은 그대로 유지됩니다 — [시작하기](Getting-Started-(Korean)#데이터-저장-위치) 참고.
