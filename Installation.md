@@ -36,6 +36,6 @@ Restart Obsidian. Open **Settings → Community plugins**, find **CubicJ Brewing
 
 ## 4. What you should see
 
-Open the command palette and run **Open Brewing View**. The brewing panel should appear in the right sidebar. If your ribbon is visible, you can also select its coffee icon.
+Open **Settings → CubicJ Brewing** and press the **Open** button next to **Open Brewing View**. The brewing panel should appear in the right sidebar. The **Open Brewing View** command and the ribbon coffee icon (when the ribbon is visible) work too.
 
 Continue with [Getting Started](Getting-Started) to connect your scale and make your first brew.

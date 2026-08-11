@@ -37,5 +37,5 @@ BLE, the brewing sidebar, and the live chart are desktop-only. On mobile the plu
 ## Links
 
 - [Latest release](https://github.com/cubicj/CubicJ-Brewing/releases/latest)
-- [Issue tracker](https://github.com/cubicj/CubicJ-Brewing/issues)
+- [Report an issue](https://github.com/cubicj/CubicJ-Brewing/issues)
 - [README](https://github.com/cubicj/CubicJ-Brewing#readme)

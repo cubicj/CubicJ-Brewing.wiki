@@ -19,7 +19,7 @@ Add this block to a dashboard note. One bean inventory block per vault is usuall
 
 *The beans block shows roast age, remaining weight, status, and a shortcut for adding beans.*
 
-Select **+ New Bean** to create a bean note in your configured Bean Folder. A depleted bean moves to **Past Beans**. Select **Repurchase** to start a new bag — its remaining weight shows **N/A** until you enter the new roast date and weight.
+Select **+ New Bean** to create a bean note in your configured Bean Folder. Click a bean's remaining weight to edit it in place — handy when you top up or correct the amount. A depleted bean moves to **Past Beans**. Select **Repurchase** to start a new bag — its remaining weight shows **N/A** until you enter the new roast date and weight.
 
 ## Show bean history with a `brews` block
 
@@ -45,6 +45,8 @@ weight: 200
 <img src="https://raw.githubusercontent.com/wiki/cubicj/CubicJ-Brewing/images/en-brews-block.png" alt="Bean note showing a brew history table with a recent record" width="720">
 
 *The brews block keeps each bean's saved brew history inside its note.*
+
+Select the pencil icon on a record's memo to edit it inline, right in the table.
 
 ## Review the day with a `brew-day` block
 
@@ -78,3 +80,5 @@ Everything is stored as plain files inside your vault, so Obsidian Sync and back
 | Brew profiles (weight curves) | `cubicj-brewing/brew-profiles/*.json` |
 | Equipment | `cubicj-brewing/equipment.json` |
 | Plugin settings | `.obsidian/plugins/cubicj-brewing/data.json` |
+
+Next: [Settings & Equipment](Settings-and-Equipment)

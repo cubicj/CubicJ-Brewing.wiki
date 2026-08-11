@@ -37,5 +37,5 @@ BLE, 브루잉 사이드바, 실시간 차트는 데스크톱 전용입니다. �
 ## 링크
 
 - [최신 릴리즈](https://github.com/cubicj/CubicJ-Brewing/releases/latest)
-- [이슈 트래커](https://github.com/cubicj/CubicJ-Brewing/issues)
+- [이슈 제보하기](https://github.com/cubicj/CubicJ-Brewing/issues)
 - [README](https://github.com/cubicj/CubicJ-Brewing#readme)
