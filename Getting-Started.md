@@ -79,6 +79,7 @@ If you added bypass water, record it in the **Addition** field — its **auto** 
 | Tare Scale | Zeroes the scale |
 | Auto-fill Weight | Fills the dose field from the current scale reading |
 | Proceed / Start / Stop / Save | Advances the brew flow |
+| Start / Stop / Reset Timer | Cycles the scale timer, just like the timer button in the view |
 | Power Off Scale | Turns the scale off |
 
 To set hotkeys, open **Settings → Hotkeys** and search for CubicJ Brewing. **Proceed / Start / Stop / Save** on a hotkey lets you run the whole brew flow without touching the mouse mid-pour.
