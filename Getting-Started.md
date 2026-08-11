@@ -6,25 +6,67 @@
 
 ## Open the brewing view
 
-Click the coffee icon in the ribbon, or run the command **Open Brewing View**. The brewing panel opens in the right sidebar.
+Open the command palette and run **Open Brewing View**. The brewing panel opens in the right sidebar. If your ribbon is visible, the coffee icon opens the same view.
 
 ## Connect your scale
 
-1. Turn on the Acaia Pearl S and make sure no other app is connected to it (close the Acaia app on your phone — the scale accepts one connection at a time)
-2. Click **Connect Scale** at the top of the brewing view
-3. The plugin scans, connects, and shows **Connected** with the live weight readout
+1. Turn on the Acaia Pearl S. Close the Acaia mobile app and any other app using the scale: the Pearl S accepts only one connection at a time.
 
-If the connection drops mid-session, the plugin retries automatically (up to 3 attempts). You can also use the **Connect / Disconnect Scale** command.
+<img src="https://raw.githubusercontent.com/wiki/cubicj/CubicJ-Brewing/images/en-view-connect.png" alt="Brewing sidebar showing a disconnected scale and the Connect Scale button" width="720">
+
+*Start from the disconnected brewing view with your Pearl S powered on.*
+
+2. Select **Connect Scale**. Wait for the status to change to **Connected** and check that the live weight responds.
+
+<img src="https://raw.githubusercontent.com/wiki/cubicj/CubicJ-Brewing/images/en-view-connected.png" alt="Brewing sidebar showing a connected Pearl S and live weight" width="720">
+
+*Connected confirms that the plugin is receiving live weight from the scale.*
+
+If the connection drops mid-session, the plugin retries automatically up to three times. You can also run **Connect / Disconnect Scale**.
 
 ## The brew flow
 
-The brewing view walks you through five accordion steps:
+Work through the five accordion steps from top to bottom.
 
-1. **Brew Method** — Filter or Espresso; each has its own parameter set
-2. **Bean Selection** — pick from your active beans; the previous brew's settings are shown for reference
-3. **Brew Variables** — grinder, grind size, RPM, dose, water temperature, and dripper/filter (Filter) or basket/drink (Espresso). Dose can be auto-filled from the scale
-4. **Brewing** — press **Start Brewing**; the live weight chart records your pour. For espresso, press **Done** when the shot finishes
-5. **Memo** — add notes and save. The bean's remaining weight is reduced by the dose automatically
+### 1. Choose a brew method
+
+<img src="https://raw.githubusercontent.com/wiki/cubicj/CubicJ-Brewing/images/en-flow-method.png" alt="Brew Method step with Filter and Espresso choices" width="720">
+
+*Choose Filter or Espresso to begin the guided brew flow.*
+
+Select **Filter** or **Espresso**. The later steps show the parameters needed for that method.
+
+### 2. Select a bean
+
+<img src="https://raw.githubusercontent.com/wiki/cubicj/CubicJ-Brewing/images/en-flow-bean.png" alt="Bean Selection step with active beans, roast days, and remaining weight" width="720">
+
+*Pick an active bean — roast age and remaining weight are shown for each.*
+
+Choose one of your active beans. Each entry shows its roast day and remaining weight.
+
+### 3. Set the brew variables
+
+<img src="https://raw.githubusercontent.com/wiki/cubicj/CubicJ-Brewing/images/en-flow-variables.png" alt="Brew Variables step with grinder RPM, dose, water temperature, and dripper controls" width="720">
+
+*Set the grinder and recipe variables before moving to the scale.*
+
+The **Previous Brew** line at the top shows your last matching brew for reference. Choose your grinder, grind size, dose, water temperature, and equipment. Filter brews use dripper and filter fields; espresso brews use basket and drink fields. Select **Auto-fill Weight** if you want to fill the dose from the current scale reading.
+
+### 4. Brew
+
+<img src="https://raw.githubusercontent.com/wiki/cubicj/CubicJ-Brewing/images/en-flow-brewing.png" alt="Live brewing step with timer, weight readout, and weight-over-time chart" width="720">
+
+*Follow the live timer, weight, and profile chart while you brew.*
+
+Select **Start Brewing** and begin your pour. The live chart records weight over time. For espresso, select **Done** when the shot finishes.
+
+### 5. Add a memo and save
+
+<img src="https://raw.githubusercontent.com/wiki/cubicj/CubicJ-Brewing/images/en-flow-memo.png" alt="Memo step with a notes field and Save control" width="720">
+
+*Add any final tasting notes, then save the brew record.*
+
+Write a short memo and select **Save**. The plugin stores the record and reduces the bean's remaining weight by the dose.
 
 ## Commands
 
@@ -37,51 +79,4 @@ The brewing view walks you through five accordion steps:
 | Proceed / Start / Stop / Save | Advances the brew flow — handy on a hotkey so you never touch the mouse mid-pour |
 | Power Off Scale | Turns the scale off |
 
-## Record keeping with code blocks
-
-Three code blocks render live widgets in your notes:
-
-- ```` ```beans ```` — bean inventory hub. Add it to any note (e.g. a "Coffee Dashboard"); one per vault is enough. Shows active/finished beans, roast days, remaining weight, and a **+ New Bean** button
-- ```` ```brews ```` — per-bean brew history table. Auto-inserted into new bean notes; requires `type: bean` frontmatter
-- ```` ```brew-day ```` — daily brew records. Add it to a daily note named `YYYY-MM-DD.md`
-
-<img src="https://raw.githubusercontent.com/cubicj/CubicJ-Brewing/main/assets/beans-table.png" alt="Bean inventory with roast days and remaining weight" width="720">
-
-*Bean inventory — roast days, remaining weight, and status tracking per bean*
-
-<img src="https://raw.githubusercontent.com/cubicj/CubicJ-Brewing/main/assets/brews-table.png" alt="Brew records table with date, method, and memo" width="720">
-
-*Per-bean brew history table*
-
-<img src="https://raw.githubusercontent.com/cubicj/CubicJ-Brewing/main/assets/brews-detail.png" alt="Brew detail modal with profile chart" width="720">
-
-*Brew detail — extraction parameters and weight-over-time profile chart*
-
-Bean notes are regular notes with frontmatter — no special folder structure required:
-
-```yaml
----
-type: bean
-roaster: My Roaster
-status: active
-roast_date: 2026-03-01
-weight: 200
----
-```
-
-## Settings
-
-- **Bean Folder** — where new bean notes are created
-- **Language** — English or Korean (restart Obsidian to apply)
-- **Debug Log** — writes a plugin log file, useful for bug reports (see [Troubleshooting](Troubleshooting#debug-logging))
-
-## Where your data lives
-
-Everything is stored as plain files inside your vault, so Obsidian Sync and backups just work:
-
-| Data | Location |
-|------|----------|
-| Bean notes | Your **Bean Folder** (regular markdown notes) |
-| Brew records | `cubicj-brewing/brew-records.json` |
-| Brew profiles (weight curves) | `cubicj-brewing/brew-profiles/*.json` |
-| Equipment & plugin settings | `.obsidian/plugins/cubicj-brewing/data.json` |
+Next: [Record Keeping](Record-Keeping)

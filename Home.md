@@ -19,9 +19,10 @@ An [Obsidian](https://obsidian.md) plugin for coffee brewing — real-time BLE s
 
 | Page | What's inside |
 |------|---------------|
-| [Installation](Installation) | Requirements, release zip layout, install steps |
-| [Getting Started](Getting-Started) | Scale connection, brew flow, code blocks, commands, settings |
-| [Troubleshooting](Troubleshooting) | Connection issues, data recovery, debug logging |
+| [Installation](Installation) | Install the release zip and enable the plugin |
+| [Getting Started](Getting-Started) | Connect your scale and complete your first guided brew |
+| [Record Keeping](Record-Keeping) | Add live coffee widgets to notes and find your saved data |
+| [Settings & Equipment](Settings-and-Equipment) | Choose plugin settings and manage your gear |
 
 ## Platform support
 
