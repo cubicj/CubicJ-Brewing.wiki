@@ -14,7 +14,7 @@ Open **Settings → CubicJ Brewing**.
 
 - **Bean Folder** — choose where new bean notes are created.
 - **Language** — choose English or Korean, then restart Obsidian to apply the change.
-- **Bluetooth addon** — shows whether the native Bluetooth addon for the scale connection is installed. **Install** (or **Reinstall**) downloads it (about 3 MB) from this plugin's GitHub release and verifies it before installing. Desktop only.
+- **Bluetooth addon** — shows whether the native Bluetooth addon for the scale connection is installed. **Install** (or **Reinstall**) downloads it (about 3 MB) from this plugin's GitHub release and verifies it before installing. If the scale connection was used in this session, reinstalling asks you to restart Obsidian first. Desktop only.
 
 ## Manage your equipment
 
