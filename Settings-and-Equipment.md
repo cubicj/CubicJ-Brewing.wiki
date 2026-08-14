@@ -8,7 +8,7 @@
 
 Open **Settings → CubicJ Brewing**.
 
-<img src="https://raw.githubusercontent.com/wiki/cubicj/CubicJ-Brewing/images/en-settings.png" alt="CubicJ Brewing settings with Bean Folder and Language controls" width="720">
+<img src="https://raw.githubusercontent.com/wiki/cubicj/CubicJ-Brewing/images/en-settings.png" alt="CubicJ Brewing settings with Bean Folder, Language, and Bluetooth addon controls" width="720">
 
 *Choose where bean notes go and which language the plugin uses.*
 

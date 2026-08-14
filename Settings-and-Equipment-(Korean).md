@@ -8,7 +8,7 @@
 
 **설정 → CubicJ Brewing**을 여세요.
 
-<img src="https://raw.githubusercontent.com/wiki/cubicj/CubicJ-Brewing/images/ko-settings.png" alt="원두 폴더와 언어 항목이 보이는 CubicJ Brewing 설정" width="720">
+<img src="https://raw.githubusercontent.com/wiki/cubicj/CubicJ-Brewing/images/ko-settings.png" alt="원두 폴더, 언어, 블루투스 애드온 항목이 보이는 CubicJ Brewing 설정" width="720">
 
 *원두 노트를 저장할 위치와 플러그인 언어를 선택하세요.*
 
