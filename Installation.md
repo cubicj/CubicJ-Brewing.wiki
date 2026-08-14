@@ -24,7 +24,7 @@ Extract the `cubicj-brewing` folder into `<your-vault>/.obsidian/plugins/`. Make
 
 *Keep every file and the noble folder together inside the extracted plugin folder.*
 
-The `noble/` folder contains the native BLE addon. Do not omit it: the plugin can load without it, but scale connection will be unavailable.
+The `noble/` folder contains the native Bluetooth addon. If it is missing, the plugin still loads and record keeping works — and you can install the addon from within Obsidian: press the connect button in the brewing view (or open **Settings → CubicJ Brewing → Bluetooth addon**) and choose **Install**. The addon (about 3 MB) is downloaded from this plugin's own GitHub release and verified before it is installed.
 
 ## 3. Enable CubicJ Brewing
 
