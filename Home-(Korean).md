@@ -8,6 +8,8 @@
 
 > 현재 **Windows**에서 **Acaia Pearl S**를 지원합니다. 다른 Acaia 모델과 플랫폼도 지원할 예정입니다.
 
+[Obsidian 커뮤니티 플러그인 디렉토리](https://community.obsidian.md/plugins/cubicj-brewing)에 등록되어 있어 Obsidian의 **설정 → 커뮤니티 플러그인**에서 바로 설치할 수 있습니다.
+
 ## 주요 기능
 
 - 별도 앱 없이 Acaia Pearl S에 블루투스로 직접 연결
@@ -19,7 +21,7 @@
 
 | 페이지 | 내용 |
 |------|---------------|
-| [설치](Installation-(Korean)) | 릴리즈 zip을 설치하고 플러그인을 활성화하는 방법 |
+| [설치](Installation-(Korean)) | 커뮤니티 디렉토리 또는 릴리즈 zip으로 설치하는 방법 |
 | [시작하기](Getting-Started-(Korean)) | 저울을 연결하고 첫 브루잉을 완료하는 방법 |
 | [기록 관리](Record-Keeping-(Korean)) | 노트에 실시간 커피 위젯을 추가하고 저장된 데이터를 찾는 방법 |
 | [설정과 장비](Settings-and-Equipment-(Korean)) | 플러그인을 설정하고 장비를 관리하는 방법 |
@@ -36,6 +38,7 @@ BLE, 브루잉 사이드바, 실시간 차트는 데스크톱 전용입니다. �
 
 ## 링크
 
+- [커뮤니티 플러그인 등록 페이지](https://community.obsidian.md/plugins/cubicj-brewing)
 - [최신 릴리즈](https://github.com/cubicj/CubicJ-Brewing/releases/latest)
 - [이슈 제보하기](https://github.com/cubicj/CubicJ-Brewing/issues)
 - [README](https://github.com/cubicj/CubicJ-Brewing#readme)

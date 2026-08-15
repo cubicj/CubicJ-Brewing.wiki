@@ -8,6 +8,8 @@ An [Obsidian](https://obsidian.md) plugin for coffee brewing — real-time BLE s
 
 > Currently supports **Acaia Pearl S** on **Windows**. Other Acaia models and platforms are planned.
 
+Available in the [Obsidian community plugin directory](https://community.obsidian.md/plugins/cubicj-brewing) — install it directly from **Settings → Community plugins** in Obsidian.
+
 ## What it does
 
 - Connects directly to an Acaia Pearl S over Bluetooth — no companion app required
@@ -19,7 +21,7 @@ An [Obsidian](https://obsidian.md) plugin for coffee brewing — real-time BLE s
 
 | Page | What's inside |
 |------|---------------|
-| [Installation](Installation) | Install the release zip and enable the plugin |
+| [Installation](Installation) | Install from the community directory or the release zip |
 | [Getting Started](Getting-Started) | Connect your scale and complete your first guided brew |
 | [Record Keeping](Record-Keeping) | Add live coffee widgets to notes and find your saved data |
 | [Settings & Equipment](Settings-and-Equipment) | Choose plugin settings and manage your gear |
@@ -36,6 +38,7 @@ BLE, the brewing sidebar, and the live chart are desktop-only. On mobile the plu
 
 ## Links
 
+- [Community plugin listing](https://community.obsidian.md/plugins/cubicj-brewing)
 - [Latest release](https://github.com/cubicj/CubicJ-Brewing/releases/latest)
 - [Report an issue](https://github.com/cubicj/CubicJ-Brewing/issues)
 - [README](https://github.com/cubicj/CubicJ-Brewing#readme)
